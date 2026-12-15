@@ -1,0 +1,27 @@
+# Photos and edits stay on the PC, never in git
+inbox/*
+work/*
+!inbox/.keep
+!work/.keep
+*.cr2
+*.cr3
+*.nef
+*.arw
+*.raf
+*.dng
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.xmp
+*.xmp.bak
+
+# Per-PC settings
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Leftovers
+__pycache__/
+*.zip
+setup-*.log

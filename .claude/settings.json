@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__darktable",
+      "Bash(python tools/photo_out.py:*)",
+      "Bash(py tools/photo_out.py:*)"
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+# This PC
+
+- `EXPORT_DIR = C:\Users\YOURNAME\Pictures\Edit\export`
+  (a mapped drive letter is more reliable than `\\NAS\...` for a NAS folder)
